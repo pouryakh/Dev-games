@@ -1,0 +1,77 @@
+.dev__header {
+  width: 100%;
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+  @include CenterizeTag(space-between, center);
+  @include Responsive(mid) {
+    flex-direction: column;
+  }
+  &-title {
+    width: 40%;
+    @include Responsive(mid) {
+      @include CenterizeTag(center, center);
+      width: 100%;
+      padding: 0.5rem;
+      gap: 5px;
+    }
+  }
+  &-items {
+    width: 70%;
+    @include CenterizeTag(space-between, center);
+    @include Responsive(mid) {
+      @include CenterizeTag(center, center);
+      gap: 1.5rem;
+      padding: 0.5rem;
+    }
+    @include Responsive(xs) {
+      width: 100%;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+  }
+  &-item {
+    padding: 5px 0px;
+    color: $color-white;
+    transition: all 0.3s ease-in-out;
+    &-text {
+      font-size: $font-size-default;
+      font-weight: 600;
+      @include Responsive(xs) {
+        font-size: $font-size-mid;
+      }
+    }
+    &.active {
+      border-top: solid 2px $color-secondary;
+      color: $color-secondary;
+      padding: 5px 0px;
+      transition: all 0.3s ease-in-out;
+    }
+    &:hover {
+      cursor: pointer;
+      border-top: solid 2px $color-secondary;
+      color: $color-secondary;
+    }
+  }
+  &-buttons {
+    width: 20%;
+    @include CenterizeTag(flex-end, center);
+    gap: 3px;
+    @include Responsive(mid) {
+      display: none;
+    }
+  }
+  &-button {
+    width: 40px;
+    height: 40px;
+    background-color: $color-secondary;
+    @include CenterizeTag(center, center);
+    color: $color-white;
+    border-radius: 5px;
+    transition: all 0.3s ease-in-out;
+    &:hover {
+      cursor: pointer;
+      transform: scale(102%);
+      opacity: 0.9;
+    }
+  }
+}

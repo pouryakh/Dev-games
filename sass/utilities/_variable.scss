@@ -1,0 +1,49 @@
+//* colors ---------------------------
+
+//! main colors
+
+$color-primary: #202938;
+$color-secondary: #206fdd;
+$color-secondary--light: #207cbd;
+$color-secondary--lightest: #74aef3b5;
+$color-tertiary: #ff00aa;
+
+//! other colors
+
+$color-white: #fff;
+$color-black: black;
+$color-gray: #ffffff7a;
+$color-bg: #111a23;
+$color-green: rgb(0, 184, 0);
+$color-green-darken: green;
+$color-yellow: #ffef00;
+$color-orange: orange;
+$color-orange--light: orange;
+$color-flag-red: red;
+$color-flag-perpule: #e73bf3;
+$color-red--dark: #9b061c;
+$color-purpule: #d338f8;
+$color-purpule--dark: #7e30a0;
+
+//* fonts -----------------------------
+
+//! font size
+
+$font-size-default: 1.5rem;
+$font-size-mid: 1.3rem;
+$font-size-sm: 1.1rem;
+$font-size-min: 0.9rem;
+$font-size-lg: 1.8rem;
+$font-size-lg-sm: 1.6rem;
+$font-size-title: 2.2rem;
+$font-size-title-max: 2.8rem;
+
+//! font family
+
+$font-main: "Poppins", sans-serif;
+$font-dm: "DM Sans", sans-serif;
+$font-rubik: "Rubik", sans-serif;
+
+//* width -----------------------
+
+$main-width: 95%;

@@ -1,0 +1,50 @@
+@mixin CenterizeTag($justify: null, $align: null) {
+  display: flex;
+  @if $justify != null {
+    justify-content: $justify;
+  }
+  @if $align != null {
+    align-items: $align;
+  }
+}
+
+@mixin Responsive($breakpoint) {
+  //! -------- 0 - 576px = 36em ----------- //
+  @if $breakpoint == xs {
+    @media only screen and (max-width: 36em) {
+      @content;
+    }
+  }
+  //! -------- 576px - 768px = 48em ----------- //
+  @if $breakpoint == s {
+    @media only screen and (max-width: 48em) {
+      @content;
+    }
+  }
+  //! -------- 768px - 992px = 62em ----------- //
+  @if $breakpoint == mid {
+    @media only screen and (max-width: 62em) {
+      @content;
+    }
+  }
+
+  //! -------- 992px - 1200px = 75em ----------- //
+  @if $breakpoint == l {
+    @media only screen and (max-width: 75em) {
+      @content;
+    }
+  }
+
+  //! -------- 1200px - 1800px = 112.5em ----------- //
+  @if $breakpoint == xl {
+    @media only screen and (max-width: 112.5em) {
+      @content;
+    }
+  }
+  //! -------- 1800px >>> = 112.5em ----------- //
+  @if $breakpoint == xll {
+    @media only screen and (min-width: 112.5em) {
+      @content;
+    }
+  }
+}

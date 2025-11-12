@@ -1,0 +1,142 @@
+.stream {
+  width: 100%;
+
+  &__content {
+    width: $main-width;
+    margin: 0px auto;
+    padding: 20px 0px;
+  }
+
+  //!   <!--! --------------- streamers items  ------------------  -->
+
+  &__items {
+    width: 100%;
+    padding: 5rem 0px;
+    overflow-x: auto;
+    @include CenterizeTag(space-between, center);
+    @include Responsive(mid) {
+      overflow-x: hidden;
+      width: 85%;
+      margin: 0 auto;
+      flex-wrap: wrap;
+      justify-content: center;
+      row-gap: 5rem;
+      column-gap: 3rem;
+    }
+    @include Responsive(xs) {
+      width: 100%;
+      padding: 2rem 0rem;
+      row-gap: 1rem;
+    }
+  }
+  &__item {
+    width: 16%;
+    min-width: 180px;
+    @include Responsive(xs) {
+      min-width: 100%;
+      position: relative;
+    }
+    @include Responsive(s) {
+      width: 40% !important;
+      position: relative;
+    }
+    position: relative;
+    padding: 10px 0px;
+    &-bg {
+      width: 100%;
+      height: 22rem;
+      @include Responsive(xs) {
+        height: auto;
+        max-height: 35rem;
+      }
+      border: 4px solid $color-white;
+      border-radius: 20px;
+      overflow: hidden;
+      transition: all 0.2s ease-in-out;
+      margin-bottom: 10px;
+      &-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: all 0.2s ease-in-out;
+      }
+      &:hover {
+        cursor: pointer;
+        transform: scale(97%);
+        .stream__item-bg-img {
+          transform: scale(107%);
+        }
+      }
+    }
+    &-numbers {
+      width: 40px;
+      height: 70px;
+      background: url(/public/images/number.png) no-repeat;
+      background-size: 300px;
+      position: absolute;
+      top: -38px;
+      left: -5px;
+      z-index: -1;
+      @include Responsive(s) {
+        z-index: 1;
+        top: 20px;
+        left: 20px;
+        width: 54px;
+      }
+      &--2 {
+        @extend .stream__item-numbers;
+        background-position: -53px 0px;
+      }
+      &--3 {
+        @extend .stream__item-numbers;
+        background-position: -120px 0px;
+      }
+      &--4 {
+        @extend .stream__item-numbers;
+        background-position: -186px 0px;
+      }
+      &--5 {
+        @extend .stream__item-numbers;
+        background-position: -257px 0px;
+      }
+    }
+
+    //! <!--! --------------- streamers items discription ------------------  -->
+
+    &-discriptions {
+      width: 100%;
+      height: 40px;
+      margin-top: 15px;
+      @include CenterizeTag(center, center);
+      flex-direction: column;
+      gap: 7px;
+      @include Responsive(xs) {
+        position: absolute;
+        top: 20px;
+        left: 31%;
+      }
+    }
+    &-name {
+      width: 100%;
+      @include CenterizeTag(center, center);
+      &-text {
+        color: $color-white;
+        font-size: $font-size-lg;
+        text-transform: capitalize;
+      }
+    }
+    &-positions {
+      width: 100%;
+      @include CenterizeTag(center, center);
+      gap: 5px;
+      &-text {
+        color: $color-gray;
+        font-size: $font-size-mid;
+      }
+      &-num {
+        color: $color-white;
+        font-size: $font-size-default;
+      }
+    }
+  }
+}

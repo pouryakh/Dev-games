@@ -1,0 +1,170 @@
+.closing {
+  width: 100%;
+
+  padding: 50px 0px 0px 0px;
+  &__content {
+    width: $main-width;
+    margin: 0% auto;
+    height: 100%;
+    //! ----------------- main --------------------- -->
+  }
+  &__main {
+    width: 100%;
+    height: 50rem;
+    @include CenterizeTag(space-between);
+    @include Responsive(s) {
+      flex-direction: column;
+      height: auto;
+    }
+    //! ----------------- main left --------------------- -->
+
+    &-left {
+      width: 65%;
+      height: 100%;
+      padding: 2rem;
+      background-color: $color-primary;
+      border-radius: 15px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.7s ease-in;
+      @include CenterizeTag(center, center);
+      @include Responsive(s) {
+        width: 100%;
+        padding: 1.5rem;
+        margin-bottom: 1rem;
+      }
+      &-bg {
+        width: 100%;
+        height: 100%;
+        border-radius: 15px;
+        overflow: hidden;
+        position: relative;
+        @include CenterizeTag(center, center);
+        &-img {
+          width: 100%;
+          height: 100%;
+          object-fit: cover;
+          transition: all 0.5s ease-in;
+        }
+        &-cover {
+          width: 100%;
+          height: 100%;
+          position: absolute;
+          top: 100%;
+          left: 0%;
+          background: linear-gradient(120deg, #4375b2 39%, #a43337 100%);
+          @include CenterizeTag(center, center);
+          transition: all 0.5s ease-in;
+          opacity: 0.7;
+        }
+        &-text {
+          color: $color-white;
+          font-size: $font-size-title-max;
+          font-weight: bold;
+        }
+      }
+
+      &-discount {
+        width: 35rem;
+        height: 6rem;
+        position: absolute;
+        top: 5%;
+        right: -15%;
+        background-color: $color-yellow;
+        transform: rotate(35deg);
+        @include Responsive(xs) {
+          width: 30rem;
+          height: 5rem;
+          top: 10%;
+          right: -13%;
+        }
+        &-content {
+          width: 70%;
+          height: 100%;
+          margin: 0% auto;
+          @include CenterizeTag(center, center);
+        }
+        &-text {
+          color: $color-primary;
+          letter-spacing: 1px;
+          font-weight: bold;
+          font-size: $font-size-lg;
+          @include Responsive(xs) {
+            font-size: $font-size-default;
+          }
+        }
+      }
+
+      &:hover {
+        cursor: pointer;
+        .closing__main-left-bg-cover {
+          top: 0 !important;
+        }
+        .closing__main-left-bg-img {
+          transform: scale(115%);
+        }
+      }
+    }
+
+    //! ----------------- main right --------------------- -->
+
+    &-right {
+      width: 33%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 2%;
+      @include Responsive(s) {
+        width: 100%;
+      }
+      &-box {
+        width: 100%;
+        height: 49%;
+        background-color: $color-primary;
+        padding: 15px;
+        border-radius: 15px;
+      }
+      &-content {
+        width: 100%;
+        height: 100%;
+        overflow: hidden;
+        border-radius: 15px;
+        position: relative;
+      }
+      &-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+      &-discription {
+        position: absolute;
+        top: 4%;
+        left: 4%;
+      }
+      &-text {
+        display: block;
+        color: $color-white;
+        font-size: $font-size-sm;
+        font-weight: bold;
+        line-height: 18px;
+      }
+      &-play {
+        position: absolute;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        right: 0;
+        margin: auto;
+        width: 4rem;
+        height: 4rem;
+        border-radius: 100%;
+        background-color: $color-secondary;
+        box-shadow: 0 0 15px #7ab4ff;
+        @include CenterizeTag(center, center);
+        &-icon {
+          color: $color-white;
+        }
+      }
+    }
+  }
+}

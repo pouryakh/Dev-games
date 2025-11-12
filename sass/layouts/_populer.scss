@@ -1,0 +1,183 @@
+.populer {
+  width: 100%;
+  &__content {
+    width: $main-width;
+    margin: 0% auto;
+
+    //! --------------- populer items  ------------------- -->
+
+    &-items {
+      width: 100%;
+      @include CenterizeTag(space-between, center);
+      @include Responsive(mid) {
+        flex-direction: column;
+      }
+    }
+    &-item {
+      width: 31%;
+      height: 100%;
+      @include Responsive(mid) {
+        width: 100%;
+      }
+
+      &-bg {
+        width: 100%;
+        height: auto;
+        padding: 0.7rem;
+        position: relative;
+        @include CenterizeTag(center, center);
+        background-color: $color-primary;
+        border-radius: 10px;
+        overflow: hidden;
+        transition: all 0.3s ease-in-out;
+        &-2 {
+          max-height: 18rem;
+          @include Responsive(l) {
+            max-height: 16rem;
+          }
+          @include Responsive(mid) {
+            max-height: none;
+          }
+        }
+
+        &-img {
+          width: 100%;
+          height: 100%;
+          border-radius: 10px;
+          object-fit: cover;
+        }
+        &-shape {
+          width: 40%;
+          height: 100%;
+          position: absolute;
+          background-color: $color-orange;
+          opacity: 0.8;
+          top: 0px;
+          right: 0px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 2;
+          transition: all 0.7s ease-in-out;
+          clip-path: polygon(30% 0%, 100% 0%, 100% 100%, 0% 100%);
+          &-text {
+            color: $color-white;
+            font-size: $font-size-lg;
+            font-weight: bold;
+          }
+          &--2 {
+            @extend .populer__content-item-bg-shape;
+            width: 44%;
+            background-color: $color-orange--light;
+            z-index: 1;
+          }
+        }
+        &:hover {
+          cursor: pointer;
+          transform: translateY(-8px);
+          @include Responsive(mid) {
+            transform: translateY(0);
+          }
+
+          .populer__content-item-bg-shape {
+            width: 97%;
+            opacity: 0.6;
+          }
+          .populer__content-item-bg-shape--2 {
+            width: 100%;
+            opacity: 0.6;
+          }
+        }
+      }
+      &-discriptions {
+        width: 100%;
+        @include CenterizeTag(space-between, center);
+        @include Responsive(mid) {
+          padding: 1rem;
+        }
+        @include Responsive(xs) {
+          flex-direction: column;
+        }
+        //! --------------- populer items Left Discriptions ------------------- -->
+        &-left {
+          width: 15rem;
+          @include Responsive(mid) {
+            width: max-content;
+          }
+          @include Responsive(xs) {
+            @include CenterizeTag(center, center);
+            flex-direction: column;
+            gap: 0.5rem;
+          }
+        }
+        &-name {
+          color: $color-white;
+          font-size: $font-size-lg;
+        }
+        &-text {
+          color: $color-white;
+          font-size: $font-size-sm;
+        }
+        &-viwe {
+          @include CenterizeTag(null, center);
+          gap: 5px;
+          &-icon {
+            width: 16px;
+            height: 16px;
+            @include CenterizeTag(center, center);
+            border: 2px solid $color-green-darken;
+            border-radius: 100%;
+            box-shadow: 0 0 5px $color-green;
+          }
+          &-dot {
+            width: 8px;
+            height: 8px;
+            background-color: $color-green-darken;
+            border-radius: 100%;
+          }
+          &-num {
+            color: $color-white;
+            font-size: $font-size-min;
+            margin-left: 5px;
+          }
+          &-text {
+            color: $color-white;
+            font-size: $font-size-min;
+          }
+        }
+        //! --------------- populer items Right Discriptions ------------------ -->
+        &-right {
+          padding: 10px 0px 0px 0px;
+          @include Responsive(mid) {
+            @include CenterizeTag(center, center);
+            gap: 0.5rem;
+          }
+        }
+        &-team {
+          @include CenterizeTag(center, center);
+          width: 12rem;
+          height: 4rem;
+          gap: 7px;
+          &-bg {
+            width: 2rem;
+          }
+          &-logo {
+            width: 100%;
+          }
+          &-name {
+            color: $color-white;
+            font-size: $font-size-default;
+          }
+        }
+        &-num {
+          @include CenterizeTag(center, center);
+          margin: 10px;
+          color: $color-orange;
+          font-size: $font-size-lg;
+        }
+      }
+    }
+  }
+
+  //! ---------------- populer items ------------------  -->
+}

@@ -1,0 +1,104 @@
+.footer {
+  width: 100%;
+  background-color: $color-primary;
+  padding: 3.5rem 0px;
+
+  &__content {
+    width: $main-width;
+    margin: 0% auto;
+    height: 100%;
+    @include CenterizeTag(space-between, center);
+    @include Responsive(s) {
+      flex-wrap: wrap;
+      width: 70%;
+      column-gap: 8rem;
+      row-gap: 2rem;
+      justify-content: center;
+    }
+    @include Responsive(xs) {
+      width: 100%;
+      column-gap: 6rem;
+    }
+  }
+  &__logo {
+    width: 15rem;
+    height: 100%;
+    @include CenterizeTag(center, center);
+    flex-direction: column;
+    gap: 15px;
+    @include Responsive(xs) {
+      display: none;
+    }
+    &-bg {
+      width: 100%;
+    }
+    &-img {
+      width: 100%;
+      object-fit: cover;
+    }
+    &-text {
+      color: $color-white;
+      font-size: $font-size-lg;
+      font-weight: bold;
+    }
+  }
+  &__link {
+    width: 17%;
+    height: 100%;
+    @include CenterizeTag(space-between, center);
+    @include Responsive(s) {
+      gap: 0.5rem;
+      width: max-content;
+    }
+    &-text {
+      color: $color-gray;
+      text-transform: uppercase;
+      font-size: $font-size-sm;
+      font-weight: bold;
+      transition: all 0.2s ease-in;
+      &:hover {
+        cursor: pointer;
+        color: $color-secondary--light;
+      }
+    }
+  }
+  &__social {
+    width: max-content;
+    height: 100%;
+    @include CenterizeTag(space-between, center);
+    @include Responsive(s) {
+      gap: 0.5rem;
+    }
+    &-logo {
+      width: 4rem;
+      height: 4rem;
+      border-radius: 5px;
+      background-color: $color-bg;
+      box-shadow: 0 0 9px rgba(255, 255, 255, 0.2);
+      @include CenterizeTag(center, center);
+      transition: all 0.5s ease-in-out;
+      @include Responsive(xs) {
+        padding: 0.25rem;
+      }
+      &:hover {
+        cursor: pointer;
+        transform: translatey(-5px);
+        .footer__social-icon {
+          color: $color-secondary;
+          transform: rotateY(360deg);
+        }
+      }
+    }
+    &-icon {
+      font-size: 19px;
+      color: $color-white;
+      transition: all 0.5s ease-in-out;
+    }
+  }
+  &__text {
+    height: 100%;
+    @include CenterizeTag(flex-end, center);
+    color: $color-gray;
+    font-size: $font-size-default;
+  }
+}

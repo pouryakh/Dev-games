@@ -1,0 +1,36 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 62.5%;
+  @include Responsive(mid) {
+    font-size: 58%;
+  }
+  @include Responsive(s) {
+    font-size: 54%;
+  }
+  @include Responsive(xs) {
+    font-size: 50%;
+  }
+}
+ul,
+li {
+  list-style: none;
+}
+
+body {
+  font-family: $font-main;
+  background-color: $color-bg;
+  font-weight: 500;
+  position: relative;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0%;
+}

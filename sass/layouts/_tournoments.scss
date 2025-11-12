@@ -1,0 +1,665 @@
+.tournoments {
+  width: 100%;
+  &__content {
+    width: $main-width;
+    height: 100%;
+    margin: 0% auto;
+  }
+  &__main {
+    width: 100%;
+    height: 75rem;
+    @include CenterizeTag(space-between, center);
+    @include Responsive(mid) {
+      @include CenterizeTag(center, center);
+      flex-direction: column;
+      height: auto;
+    }
+    &-left {
+      width: 69%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      @include Responsive(mid) {
+        width: 100%;
+      }
+    }
+
+    &-right {
+      width: 30%;
+      height: 100%;
+      background-color: $color-primary;
+      border-radius: 15px;
+      padding: 10px 0px;
+      @include Responsive(mid) {
+        width: 100%;
+        margin-top: 1rem;
+      }
+    }
+  }
+
+  //! <!--! ----------------  TOURNAMENTS Left------------------  -->
+
+  &__final {
+    width: 100%;
+    height: 60%;
+    background-color: $color-primary;
+    border-radius: 15px;
+
+    @include Responsive(mid) {
+      height: auto;
+      padding-bottom: 5.5rem;
+    }
+
+    &-content {
+      width: 95%;
+      height: 100%;
+      margin: 0 auto;
+      @include CenterizeTag(space-between);
+      @include Responsive(mid) {
+        flex-direction: column;
+      }
+    }
+    //! <!--! ----------------  TOURNAMENTS Left battel------------------  -->
+
+    &-battel {
+      width: 70%;
+      padding: 10px 0px;
+      @include Responsive(mid) {
+        width: 100%;
+      }
+      //? ---------- battel header --------------- >>
+      &-header {
+        width: 100%;
+        &-title {
+          color: $color-white;
+          font-weight: bold;
+          line-height: 4rem;
+        }
+        &-text {
+          color: $color-green;
+          font-size: $font-size-mid;
+          text-transform: lowercase;
+        }
+      }
+      //? ------------- battel main --------------- >>
+      &-main {
+        width: 100%;
+        height: 27rem;
+        @include CenterizeTag(space-between, center);
+        @include Responsive(xs) {
+          overflow-x: auto;
+        }
+        &-x {
+          width: 7rem;
+          @include CenterizeTag(center, center);
+          &-img {
+            width: 3rem;
+            object-fit: cover;
+          }
+        }
+        &-team {
+          width: 32%;
+          padding: 0px 5px;
+          height: fit-content;
+          @include CenterizeTag(center, center);
+          flex-direction: column;
+          gap: 3rem;
+          //! ------------- battel main flags --------------- >>
+
+          &-flags {
+            width: 11rem;
+            height: 11rem;
+            border-radius: 100%;
+            box-shadow: 0 0 20px #8383ff;
+
+            @include CenterizeTag(center, center);
+            background-image: conic-gradient(
+              $color-flag-red 25%,
+              $color-flag-perpule 0
+            );
+            @include Responsive(xs) {
+              width: 9rem;
+              height: 9rem;
+            }
+            &--bigger {
+              @extend .tournoments__final-battel-main-team-flags;
+              width: 15rem;
+              height: 15rem;
+              background-image: conic-gradient(red 25%, blue 0);
+              @include Responsive(xs) {
+                width: 11rem;
+                height: 11rem;
+              }
+            }
+            &--yellow {
+              @extend .tournoments__final-battel-main-team-flags;
+              background-image: conic-gradient(yellow 25%, blue 0);
+            }
+          }
+          &-circle2 {
+            width: 95%;
+            height: 95%;
+            border-radius: 100%;
+            @include CenterizeTag(center, center);
+            background: radial-gradient(
+              circle,
+              #9c091c 0,
+              #e31c3b 50%,
+              #323676 100%
+            );
+
+            &--blue {
+              @extend .tournoments__final-battel-main-team-circle2;
+              background: radial-gradient(
+                circle,
+                #0658c6 0,
+                #0c678a 50%,
+                #000307 100%
+              );
+            }
+            &--yellow {
+              @extend .tournoments__final-battel-main-team-circle2;
+              background: radial-gradient(
+                circle,
+                #eca819 0,
+                #eca819 50%,
+                #000307 100%
+              );
+            }
+          }
+          &-img {
+            width: 50%;
+            object-fit: cover;
+          }
+          //! ------------- battel main discription --------------- >>
+          &-discription {
+            width: 100%;
+            @include CenterizeTag(center, center);
+            flex-direction: column;
+            gap: 5px;
+          }
+          &-name {
+            color: $color-white;
+            font-size: $font-size-default;
+          }
+          &-text {
+            color: $color-gray;
+            font-size: $font-size-mid;
+          }
+        }
+      }
+
+      //? ------------- battel percented --------------- >>
+
+      &-percented {
+        width: 100%;
+        height: auto;
+        border-radius: 15px;
+        margin-top: 2rem;
+        background-color: $color-bg;
+
+        &-num {
+          display: block;
+          width: 95%;
+          height: 100%;
+          border-radius: 15px;
+          color: $color-black;
+          @include CenterizeTag(center, center);
+          background: linear-gradient(
+            120deg,
+            yellow 0%,
+            #e4ec7f 50%,
+            #ffffb7 70%
+          );
+          @include Responsive(mid) {
+            padding: 0.7rem;
+          }
+        }
+      }
+    }
+    //! <!--! ----------------  TOURNAMENTS Left group------------------  -->
+
+    &-group {
+      width: 28%;
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      gap: 3%;
+      @include Responsive(mid) {
+        width: 100%;
+      }
+      //? <-- -------------- group header ---------------------- -->
+      &-header {
+        width: 100%;
+        height: 8%;
+        margin-top: 1rem;
+        @include CenterizeTag(space-between, center);
+        &-text {
+          display: block;
+          width: 70%;
+          height: 100%;
+          border-radius: 5px;
+          color: $color-white;
+          font-size: $font-size-default;
+          background-color: $color-secondary;
+          @include CenterizeTag(center, center);
+          @include Responsive(mid) {
+            padding: 1rem;
+          }
+        }
+        &-icon {
+          width: 14%;
+          height: 100%;
+          border-radius: 5px;
+          color: $color-white;
+          font-size: $font-size-mid;
+          background-color: $color-secondary;
+          @include CenterizeTag(center, center);
+          @include Responsive(mid) {
+            padding: 1.5rem;
+          }
+        }
+      }
+      //? <-- -------------- group main ---------------------- -->
+
+      &-main {
+        width: 100%;
+        height: 89%;
+        display: flex;
+        flex-direction: column;
+        gap: 1%;
+        &-box {
+          width: 100%;
+          height: 15%;
+          background-color: $color-bg;
+          border-radius: 5px;
+          padding: 0px 5px;
+          @include CenterizeTag(space-between, center);
+          transition: all 0.1s ease-in;
+          @include Responsive(mid) {
+            padding: 1rem;
+          }
+          &--active {
+            @extend .tournoments__final-group-main-box;
+            background-color: $color-red--dark;
+          }
+          &:hover {
+            cursor: pointer;
+            background-color: $color-red--dark;
+          }
+          &-left {
+            width: 55%;
+            height: 100%;
+            @include CenterizeTag(space-between, center);
+          }
+          &-right {
+            width: 40%;
+            height: 100%;
+            @include CenterizeTag(space-between, center);
+          }
+        }
+        //* ---------------- main left box------------------ -- >
+
+        &-num {
+          display: inline-block;
+          color: $color-white;
+          width: 18%;
+          height: 50%;
+          background-color: $color-primary;
+          border-radius: 5px;
+          font-size: $font-size-sm;
+          opacity: 0.9;
+          @include CenterizeTag(center, center);
+          @include Responsive(mid) {
+            font-size: $font-size-lg-sm;
+            height: 100%;
+            width: max-content;
+            padding: 3rem;
+          }
+          @include Responsive(xs) {
+            font-size: $font-size-default;
+            padding: 2rem;
+          }
+        }
+        &-icon {
+          width: 18%;
+          height: 50%;
+          @include CenterizeTag(space-between, center);
+          &-img {
+            width: 100%;
+            object-fit: cover;
+          }
+        }
+        &-name {
+          display: inline-block;
+          color: $color-white;
+          width: 50%;
+          font-size: $font-size-sm;
+          font-weight: bold;
+          line-height: 1.7rem;
+          @include Responsive(mid) {
+            font-size: $font-size-lg-sm;
+          }
+          @include Responsive(xs) {
+            font-size: $font-size-default;
+          }
+        }
+        //* ---------------- main right box------------------ -- >
+
+        &-coin {
+          width: 20%;
+          height: 100%;
+          @include CenterizeTag(center, center);
+          &-img {
+            width: 100%;
+            object-fit: cover;
+          }
+        }
+        &-score {
+          color: $color-white;
+          font-size: $font-size-mid;
+          @include Responsive(mid) {
+            font-size: $font-size-lg-sm;
+          }
+        }
+        &-rate {
+          color: $color-white;
+          opacity: 0.9;
+          font-size: $font-size-min;
+          background-color: $color-primary;
+          display: inline-block;
+          width: 30%;
+          height: 45%;
+          @include CenterizeTag(center, center);
+          border-radius: 5px;
+          @include Responsive(mid) {
+            font-size: $font-size-lg-sm;
+            height: 100%;
+            width: max-content;
+            padding: 3rem;
+          }
+          @include Responsive(xs) {
+            font-size: $font-size-default;
+            padding: 2rem;
+          }
+        }
+      }
+    }
+  }
+  //! <!--! ----------------  TOURNAMENTS Left result------------------  -->
+
+  &__result {
+    width: 100%;
+    height: 15%;
+    background-color: $color-primary;
+    border-radius: 15px;
+    @include CenterizeTag(null, center);
+    position: relative;
+    gap: 20px;
+    overflow: hidden;
+    z-index: -3;
+    @include Responsive(xs) {
+      display: none;
+    }
+    &-pentagon {
+      width: 22%;
+      height: 100%;
+      position: absolute;
+      top: 0%;
+      right: 0%;
+      clip-path: polygon(25% 0%, 100% 0%, 100% 100%, 0% 100%);
+      @include CenterizeTag(center, center);
+      @include Responsive(mid) {
+        flex-wrap: wrap;
+      }
+      &.purpule--light {
+        background-color: $color-purpule;
+        z-index: -1;
+      }
+      &.purpule--dark {
+        background-color: $color-purpule--dark;
+        right: 1.5%;
+        z-index: -2;
+      }
+      &.blue--light {
+        background-color: $color-secondary;
+        z-index: -1;
+      }
+      &.blue--dark {
+        background-color: $color-secondary--lightest;
+        right: 1.5%;
+        z-index: -2;
+      }
+      &-text {
+        color: $color-white;
+        font-size: $font-size-title;
+        font-weight: bold;
+      }
+    }
+    &-bg {
+      width: 12%;
+      height: 100%;
+      margin-left: 8px;
+      @include CenterizeTag(center, center);
+      &-img {
+        width: 100%;
+        object-fit: cover;
+      }
+    }
+    &-text {
+      @include CenterizeTag(null, center);
+      flex-direction: column;
+      gap: 5px;
+      &--name {
+        @extend .tournoments__result-text;
+        width: 12.5rem;
+        align-items: flex-start;
+      }
+      &-title {
+        color: $color-white;
+        font-size: $font-size-lg-sm;
+        text-transform: uppercase;
+      }
+      &-subtitle {
+        color: $color-gray;
+        font-size: $font-size-default;
+        &--min {
+          color: $color-gray;
+          font-size: $font-size-mid;
+        }
+      }
+    }
+    &-boxtext {
+      width: 60vw;
+      display: flex;
+      padding: 0.5rem;
+      @include CenterizeTag(flex-start, center);
+      @include Responsive(s) {
+        width: 48vw;
+        flex-wrap: wrap;
+        justify-content: center;
+        column-gap: 5rem;
+        row-gap: 1rem;
+      }
+    }
+  }
+  //! <!--! ----------------  TOURNAMENTS Left btn------------------  -->
+
+  &__btn {
+    width: 100%;
+    height: 7%;
+    background-color: $color-secondary;
+    border-radius: 15px;
+    @include CenterizeTag(center, center);
+    transition: all 0.3s ease-in-out;
+    @include Responsive(mid) {
+      padding: 1rem;
+    }
+    &-text {
+      color: $color-white;
+      text-transform: capitalize;
+      font-size: $font-size-default;
+      font-weight: bold;
+    }
+    &:hover {
+      cursor: pointer;
+      opacity: 0.9;
+    }
+  }
+
+  //! <!--! ----------------  TOURNAMENTS right------------------  -->
+
+  &__closing {
+    width: 95%;
+    margin: 0 auto;
+
+    &-header {
+      width: 100%;
+    }
+
+    &-btn {
+      width: 100%;
+      height: 4.5rem;
+      background: linear-gradient(
+        to right,
+        #bf953f,
+        #fcf6ba,
+        #b38728,
+        #fbf5b7,
+        #aa771c
+      );
+      border-radius: 3px;
+      margin-top: 2rem;
+      transition: all 1s ease-in-out;
+      @include CenterizeTag(center, center);
+      &-text {
+        font-size: $font-size-default;
+        font-weight: bold;
+        transition: all 0.7s ease-in-out;
+      }
+      &:hover {
+        cursor: pointer;
+        background: linear-gradient(
+          to right,
+          #bf953f,
+          #fcf6ba 15%,
+          #fcf6ba 90%,
+          #aa771c 102%
+        );
+        .tournoments__closing-btn-text {
+          letter-spacing: 2px;
+        }
+      }
+    }
+
+    &-title {
+      display: block;
+      width: 70%;
+      color: $color-white;
+      font-weight: bold;
+      line-height: 4rem;
+    }
+    &-text {
+      color: $color-green;
+      font-size: $font-size-sm;
+      font-weight: 700;
+      margin-top: 3rem;
+      text-transform: lowercase;
+    }
+  }
+  &__battels {
+    width: 100%;
+    height: 40%;
+    margin: 40px 0px;
+    &-teams {
+      width: 100%;
+      height: 70%;
+
+      &-flags {
+        width: 100%;
+        @include CenterizeTag(space-between, center);
+        @include Responsive(mid) {
+          justify-content: space-evenly;
+        }
+        &-circle {
+          width: 11rem;
+          height: 11rem;
+          border-radius: 100%;
+          box-shadow: 0 0 20px #8383ff;
+          @include CenterizeTag(center, center);
+          background-image: conic-gradient(
+            $color-flag-red 25%,
+            $color-flag-perpule 0
+          );
+          &-inner {
+            width: 95%;
+            height: 95%;
+            border-radius: 100%;
+            @include CenterizeTag(center, center);
+            background: radial-gradient(
+              circle,
+              #9c091c 0,
+              #e31c3b 50%,
+              #323676 100%
+            );
+            &-img {
+              width: 50%;
+              object-fit: cover;
+            }
+          }
+        }
+        &-result {
+          color: $color-white;
+          font-size: $font-size-lg;
+          font-weight: 700;
+        }
+      }
+
+      &-text {
+        @include CenterizeTag(space-between, center);
+        margin: 20px 0px;
+        @include Responsive(mid) {
+          width: 90%;
+          margin: 20px auto;
+        }
+        &-box {
+          width: 40%;
+          @include CenterizeTag(center, center);
+          flex-direction: column;
+          gap: 5px;
+        }
+        &-name {
+          color: $color-white;
+          text-transform: capitalize;
+        }
+        &-num {
+          color: $color-gray;
+          font-size: $font-size-mid;
+        }
+      }
+
+      &-percented {
+        width: 100%;
+        height: 1.5rem;
+        background-color: $color-bg;
+        border-radius: 20px;
+        overflow: hidden;
+        &-num {
+          width: 70%;
+          height: 100%;
+          @include CenterizeTag(center, center);
+          border-radius: 20px;
+          background: linear-gradient(
+            120deg,
+            yellow 0%,
+            #e4ec7f 50%,
+            #ffffb7 70%
+          );
+          color: $color-black;
+          font-size: $font-size-sm;
+        }
+      }
+    }
+  }
+}

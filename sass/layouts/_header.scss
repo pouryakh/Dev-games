@@ -1,0 +1,127 @@
+.header {
+  width: 100%;
+  &__content {
+    width: $main-width;
+    margin: 0px auto;
+    padding: 10px 0%;
+    @include CenterizeTag(space-between, center);
+    gap: 1.8rem;
+    &-left {
+      @include CenterizeTag(flex-end, center);
+      gap: 1rem;
+    }
+    &-right {
+      display: none;
+      @include Responsive(mid) {
+        display: inline-block;
+      }
+      cursor: pointer;
+    }
+    //! ------------------- header btn -------------- //
+    &-btn {
+      &-icon {
+        font-size: $font-size-default;
+      }
+    }
+    //!------------------------ header search ---------------//!
+    &-search {
+      position: relative;
+      @include CenterizeTag(center, center);
+      &-input {
+        @include Responsive(xs) {
+          width: 25rem;
+        }
+        width: 36rem;
+        height: 4rem;
+        padding: 1rem 2.5rem;
+        border-radius: 20px;
+        background-color: $color-primary;
+        font-size: $font-size-sm;
+        color: $color-gray;
+        border: none;
+      }
+      &-icon {
+        background-color: $color-secondary;
+        width: 4rem;
+        height: 4rem;
+        border-radius: 100%;
+        @include CenterizeTag(center, center);
+        color: $color-white;
+        position: absolute;
+        top: 0%;
+        right: 0%;
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          cursor: pointer;
+          color: $color-gray;
+        }
+        &-pic {
+          width: 1.8rem;
+          height: 1.8rem;
+        }
+      }
+    }
+    //!------------------------ header bell ---------------//!
+    &-bell {
+      position: relative;
+      @include Responsive(xs) {
+        display: none;
+      }
+      &-icon {
+        color: $color-white;
+        width: 2.5rem;
+        height: 2.5rem;
+      }
+
+      &-num {
+        width: 2rem;
+        height: 2rem;
+        border-radius: 100%;
+        background-color: $color-secondary;
+        position: absolute;
+        @include CenterizeTag(center, center);
+        top: -8px;
+        right: -5px;
+        color: $color-white;
+        font-size: $font-size-sm;
+      }
+    }
+    //!------------------------ header user ---------------//
+    &-user {
+      @include CenterizeTag(center, center);
+      gap: 0.7rem;
+      @include Responsive(mid) {
+        flex-direction: column-reverse;
+      }
+      &-name {
+        color: $color-white;
+        font-size: $font-size-mid;
+        text-transform: capitalize;
+        font-weight: 700;
+        @include Responsive(s) {
+          font-size: $font-size-sm;
+        }
+        @include Responsive(xs) {
+          display: none;
+        }
+      }
+      &-profile {
+        width: 4.5rem;
+        height: 4.5rem;
+        border-radius: 100%;
+        padding: 0.2rem;
+        background: url("../../public/images/pic-user.png") no-repeat;
+        background-size: cover;
+        border: solid 2px $color-secondary;
+        overflow: hidden;
+        opacity: 0.8;
+        @include CenterizeTag(center, center);
+        transition: all 0.3s ease-in-out;
+        &:hover {
+          cursor: pointer;
+          opacity: 1;
+        }
+      }
+    }
+  }
+}

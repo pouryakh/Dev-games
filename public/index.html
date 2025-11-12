@@ -1,0 +1,1431 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DevGames</title>
+    <!--* ----------------- fonts -------------------------->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Poppins:wght@300;500;800&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+    <!--* ----------------- end of fonts -------------------------->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-SgOJa3DmI69IUzQ2PVdRZhwQ+dy64/BUtbMJw1MZ8t5HZApcHrRKUc4W0kG879m7"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+      integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+
+  <body>
+    <main class="main">
+      <!--! ------------- sidebar ---------------- -->
+
+      <section class="sidebar" id="mySidebar">
+        <!--! ------------- sidebar Top ---------------- -->
+        <div class="sidebar__top">
+          <div class="sidebar__top-header">
+            <button
+              type="button"
+              class="btn-close sidebar__top-header-btn"
+              aria-label="Close"
+              onclick="enableScroll()"
+              id="closeSidebar"
+            ></button>
+            <div class="sidebar__top-header-playtoo">
+              <img
+                src="./images/forever.png"
+                alt=""
+                class="sidebar__top-header-playtoo-img"
+              />
+              <span class="sidebar__top-header-playtoo-text">PlayToo</span>
+            </div>
+          </div>
+          <div class="sidebar__top-title">
+            <span class="sidebar__top-title-end">FILTER BY PLATFORM</span>
+          </div>
+          <div class="sidebar__top-content">
+            <div class="sidebar__top-content-item">
+              <i
+                class="sidebar__top-content-item-icon sidebar__top-content-item-icon1"
+              ></i>
+              <span class="sidebar__top-content-item-text">
+                POPULAR STREAMS
+              </span>
+            </div>
+            <div class="sidebar__top-content-item">
+              <i
+                class="sidebar__top-content-item-icon sidebar__top-content-item-icon2"
+              ></i>
+              <span class="sidebar__top-content-item-text"> TOURNAMENTS </span>
+            </div>
+            <div class="sidebar__top-content-item">
+              <i
+                class="sidebar__top-content-item-icon sidebar__top-content-item-icon3"
+              ></i>
+              <span class="sidebar__top-content-item-text">
+                VIDEO GALLERY
+              </span>
+            </div>
+            <div class="sidebar__top-content-item">
+              <i
+                class="sidebar__top-content-item-icon sidebar__top-content-item-icon4"
+              ></i>
+              <span class="sidebar__top-content-item-text"> CHAT </span>
+            </div>
+            <div class="sidebar__top-content-item">
+              <i
+                class="sidebar__top-content-item-icon sidebar__top-content-item-icon5"
+              ></i>
+              <span class="sidebar__top-content-item-text"> SETTINGS </span>
+            </div>
+          </div>
+        </div>
+        <!--! ------------- sidebar Bottom ---------------- -->
+        <div class="sidebar__bottom">
+          <div class="sidebar__bottom-content">
+            <div class="sidebar__bottom-title">Friends</div>
+            <div class="sidebar__bottom-items">
+              <div class="sidebar__bottom-item">
+                <div class="sidebar__bottom-item-acc">
+                  <div class="sidebar__bottom-item-acc-img">
+                    <img
+                      src="./images/pic-user.png"
+                      alt=""
+                      class="sidebar__bottom-item-acc-pic"
+                    />
+                  </div>
+                  <p class="sidebar__bottom-item-acc-name">RESIDENT EVIL</p>
+                </div>
+                <i class="sidebar__bottom-item-icon2 fa-solid fa-circle"></i>
+              </div>
+              <div class="sidebar__bottom-item">
+                <div class="sidebar__bottom-item-acc">
+                  <div class="sidebar__bottom-item-acc-img">
+                    <img
+                      src="./images/pic-user.png"
+                      alt=""
+                      class="sidebar__bottom-item-acc-pic"
+                    />
+                  </div>
+                  <p class="sidebar__bottom-item-acc-name">RESIDENT EVIL</p>
+                </div>
+                <i class="sidebar__bottom-item-icon1 fa-solid fa-wifi"></i>
+              </div>
+              <div class="sidebar__bottom-item">
+                <div class="sidebar__bottom-item-acc">
+                  <div class="sidebar__bottom-item-acc-img">
+                    <img
+                      src="./images/pic-user.png"
+                      alt=""
+                      class="sidebar__bottom-item-acc-pic"
+                    />
+                  </div>
+                  <p class="sidebar__bottom-item-acc-name">Bad Toby</p>
+                </div>
+                <i class="sidebar__bottom-item-icon2 fa-solid fa-circle"></i>
+              </div>
+              <div class="sidebar__bottom-item">
+                <div class="sidebar__bottom-item-acc">
+                  <div class="sidebar__bottom-item-acc-img">
+                    <img
+                      src="./images/pic-user.png"
+                      alt=""
+                      class="sidebar__bottom-item-acc-pic"
+                    />
+                  </div>
+                  <p class="sidebar__bottom-item-acc-name">Dragon</p>
+                </div>
+                <i class="sidebar__bottom-item-icon1 fa-solid fa-wifi"></i>
+              </div>
+              <div class="sidebar__bottom-item">
+                <div class="sidebar__bottom-item-acc">
+                  <div class="sidebar__bottom-item-acc-img">
+                    <img
+                      src="./images/pic-user.png"
+                      alt=""
+                      class="sidebar__bottom-item-acc-pic"
+                    />
+                  </div>
+                  <p class="sidebar__bottom-item-acc-name">Luffy</p>
+                </div>
+
+                <i class="sidebar__bottom-item-icon2 fa-solid fa-circle"></i>
+              </div>
+              <div class="sidebar__bottom-item">
+                <div class="sidebar__bottom-item-acc">
+                  <div class="sidebar__bottom-item-acc-img">
+                    <img
+                      src="./images/pic-user.png"
+                      alt=""
+                      class="sidebar__bottom-item-acc-pic"
+                    />
+                  </div>
+                  <p class="sidebar__bottom-item-acc-name">EVIL</p>
+                </div>
+                <i class="sidebar__bottom-item-icon1 fa-solid fa-wifi"></i>
+              </div>
+            </div>
+            <div class="sidebar__bottom-img">
+              <img
+                src="./images/RocketLeage.avif"
+                alt=""
+                class="sidebar__bottom-pic"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!--! ------------- End of sidebar ---------------- -->
+
+      <!--! -------------  main ---------------- -->
+
+      <section class="devgames">
+        <!--! -------------  header ---------------- -->
+        <header class="header">
+          <div class="header__content">
+            <!--! ------------ header open button ------------- -->
+            <div>
+              <div class="header__content-right">
+                <button
+                  type="button"
+                  class="btn btn-success header__content-btn"
+                  onclick="disableScroll()"
+                  id="toggleSidebar"
+                >
+                  <i class="fas fa-bars header__content-btn-icon"></i>
+                </button>
+              </div>
+            </div>
+            <div class="header__content-left">
+              <!--! --------------header search-------------  -->
+              <div class="header__content-search">
+                <input
+                  placeholder="Search..."
+                  type="text"
+                  class="header__content-search-input"
+                />
+                <div class="header__content-search-icon">
+                  <i class="fas fa-search header__content-search-icon-pic"></i>
+                </div>
+                <!--! -------------  header bell ---------------- -->
+              </div>
+              <div class="header__content-bell">
+                <i class="fas fa-bell header__content-bell-icon"> </i>
+                <span class="header__content-bell-num">12</span>
+              </div>
+              <!--! -------------  header user ---------------- -->
+              <div class="header__content-user">
+                <span class="header__content-user-name text-center"
+                  >ALEX JOHNSON</span
+                >
+                <div class="header__content-user-profile"></div>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <!--! ----------------End of header------------------  -->
+
+        <!--! ---------------- slider------------------  -->
+        <section class="slider">
+          <div class="slider__content">
+            <img
+              src="./images/slider-image.webp"
+              alt="clash of clans"
+              class="slider__content-img"
+            />
+          </div>
+        </section>
+        <!--! ----------------End of slider------------------  -->
+
+        <!--! ---------------- populer------------------  -->
+        <section class="populer">
+          <div class="populer__content">
+            <!--! ----------------Title components_populer------------------  -->
+
+            <div class="dev__header">
+              <div class="dev__header-title">
+                <span class="text--white"> POPULAR </span>
+                <span class="text--pink"> STREAMS </span>
+              </div>
+              <div class="dev__header-items">
+                <div class="dev__header-item">
+                  <span class="dev__header-item-text">NEW</span>
+                </div>
+                <div class="dev__header-item active">
+                  <span class="dev__header-item-text">WINNERS</span>
+                </div>
+                <div class="dev__header-item">
+                  <span class="dev__header-item-text">SPECIAL EVENTS</span>
+                </div>
+                <div class="dev__header-item">
+                  <span class="dev__header-item-text">MUSIC STREAMING</span>
+                </div>
+              </div>
+            </div>
+
+            <!--! ---------------- populer items ------------------  -->
+            <div class="populer__content-items">
+              <!--! ---------------- populer item 1 ------------------  -->
+              <div class="populer__content-item">
+                <div class="populer__content-item-bg">
+                  <img
+                    src="./images/popular1.webp"
+                    alt=""
+                    class="populer__content-item-bg-img"
+                  />
+                </div>
+                <div class="populer__content-item-discriptions">
+                  <!--! ---------------- populer items Left Discriptions ------------------  -->
+                  <div class="populer__content-item-discriptions-left">
+                    <h2 class="populer__content-item-discriptions-name">
+                      STAR WARS GAMES
+                    </h2>
+                    <p class="populer__content-item-discriptions-text">
+                      watch the unique battle of the two most two powerfully
+                      teams
+                    </p>
+                    <div class="populer__content-item-discriptions-viwe">
+                      <div class="populer__content-item-discriptions-viwe-icon">
+                        <span
+                          class="populer__content-item-discriptions-viwe-dot"
+                        ></span>
+                      </div>
+                      <span class="populer__content-item-discriptions-viwe-num"
+                        >5.568
+                      </span>
+                      <span class="populer__content-item-discriptions-viwe-text"
+                        >watch online
+                      </span>
+                    </div>
+                  </div>
+                  <!--! ---------------- populer items ight Discriptions ------------------  -->
+                  <div class="populer__content-item-discriptions-right">
+                    <div
+                      class="populer__content-item-discriptions-team flex-row-reverse"
+                    >
+                      <div class="populer__content-item-discriptions-team-bg">
+                        <img
+                          src="./images/team-icon1.webp"
+                          alt=""
+                          class="populer__content-item-discriptions-team-logo"
+                        />
+                      </div>
+                      <span
+                        class="populer__content-item-discriptions-team-name text-center"
+                        >KINGS SKELETON</span
+                      >
+                    </div>
+                    <span class="populer__content-item-discriptions-num">
+                      2*2
+                    </span>
+                    <div class="populer__content-item-discriptions-team">
+                      <div class="populer__content-item-discriptions-team-bg">
+                        <img
+                          src="./images/team-icon2.webp"
+                          alt=""
+                          class="populer__content-item-discriptions-team-logo"
+                        />
+                      </div>
+                      <span
+                        class="populer__content-item-discriptions-team-name text-center"
+                        >DREAMS TEAMS</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!--! ---------------- populer item 2 ------------------  -->
+              <div class="populer__content-item">
+                <div
+                  class="populer__content-item-bg populer__content-item-bg-2"
+                >
+                  <img
+                    src="./images/popular2.webp"
+                    alt=""
+                    class="populer__content-item-bg-img"
+                  />
+                  <div class="populer__content-item-bg-shape">
+                    <span class="populer__content-item-bg-shape-text"
+                      >online</span
+                    >
+                  </div>
+                  <div class="populer__content-item-bg-shape--2"></div>
+                </div>
+                <div class="populer__content-item-discriptions">
+                  <!--! ---------------- populer items Left Discriptions ------------------  -->
+                  <div class="populer__content-item-discriptions-left">
+                    <h2 class="populer__content-item-discriptions-name">
+                      CLASH WARS GAMES
+                    </h2>
+                    <p class="populer__content-item-discriptions-text">
+                      watch the unique battle of the two most two powerfully
+                      teams
+                    </p>
+                    <div class="populer__content-item-discriptions-viwe">
+                      <div class="populer__content-item-discriptions-viwe-icon">
+                        <span
+                          class="populer__content-item-discriptions-viwe-dot"
+                        ></span>
+                      </div>
+                      <span class="populer__content-item-discriptions-viwe-num"
+                        >5.568
+                      </span>
+                      <span class="populer__content-item-discriptions-viwe-text"
+                        >watch online
+                      </span>
+                    </div>
+                  </div>
+                  <!--! ---------------- populer items ight Discriptions ------------------  -->
+                  <div class="populer__content-item-discriptions-right">
+                    <div
+                      class="populer__content-item-discriptions-team flex-row-reverse"
+                    >
+                      <div class="populer__content-item-discriptions-team-bg">
+                        <img
+                          src="./images/team-icon1.webp"
+                          alt=""
+                          class="populer__content-item-discriptions-team-logo"
+                        />
+                      </div>
+                      <span
+                        class="populer__content-item-discriptions-team-name text-center"
+                        >KINGS SKELETON</span
+                      >
+                    </div>
+                    <span class="populer__content-item-discriptions-num">
+                      2*2
+                    </span>
+                    <div class="populer__content-item-discriptions-team">
+                      <div class="populer__content-item-discriptions-team-bg">
+                        <img
+                          src="./images/team-icon2.webp"
+                          alt=""
+                          class="populer__content-item-discriptions-team-logo"
+                        />
+                      </div>
+                      <span
+                        class="populer__content-item-discriptions-team-name text-center"
+                        >DREAMS TEAMS</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!--! ---------------- populer item 3 ------------------  -->
+              <div class="populer__content-item">
+                <div class="populer__content-item-bg">
+                  <img
+                    src="./images/popular3.webp"
+                    alt=""
+                    class="populer__content-item-bg-img"
+                  />
+                </div>
+                <div class="populer__content-item-discriptions">
+                  <!--! ---------------- populer items Left Discriptions ------------------  -->
+                  <div class="populer__content-item-discriptions-left">
+                    <h2 class="populer__content-item-discriptions-name">
+                      SPIDER MAN GAMES
+                    </h2>
+                    <p class="populer__content-item-discriptions-text">
+                      watch the unique battle of the two most two powerfully
+                      teams
+                    </p>
+                    <div class="populer__content-item-discriptions-viwe">
+                      <div class="populer__content-item-discriptions-viwe-icon">
+                        <span
+                          class="populer__content-item-discriptions-viwe-dot"
+                        ></span>
+                      </div>
+                      <span class="populer__content-item-discriptions-viwe-num"
+                        >5.568
+                      </span>
+                      <span class="populer__content-item-discriptions-viwe-text"
+                        >watch online
+                      </span>
+                    </div>
+                  </div>
+                  <!--! ---------------- populer items ight Discriptions ------------------  -->
+                  <div class="populer__content-item-discriptions-right">
+                    <div
+                      class="populer__content-item-discriptions-team flex-row-reverse"
+                    >
+                      <div class="populer__content-item-discriptions-team-bg">
+                        <img
+                          src="./images/team-icon1.webp"
+                          alt=""
+                          class="populer__content-item-discriptions-team-logo"
+                        />
+                      </div>
+                      <span
+                        class="populer__content-item-discriptions-team-name text-center"
+                        >KINGS SKELETON</span
+                      >
+                    </div>
+                    <span class="populer__content-item-discriptions-num">
+                      2*2
+                    </span>
+                    <div class="populer__content-item-discriptions-team">
+                      <div class="populer__content-item-discriptions-team-bg">
+                        <img
+                          src="./images/team-icon2.webp"
+                          alt=""
+                          class="populer__content-item-discriptions-team-logo"
+                        />
+                      </div>
+                      <span
+                        class="populer__content-item-discriptions-team-name text-center"
+                        >DREAMS TEAMS</span
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--! ----------------End of populer------------------  -->
+
+        <!--! --------------- streamers  ------------------  -->
+        <section class="stream">
+          <div class="stream__content">
+            <!--! ----------------Title components_streams------------------  -->
+            <div class="dev__header">
+              <div class="dev__header-title">
+                <span class="text--white">BEST</span>
+                <span class="text--pink"> STREAMS</span>
+              </div>
+              <div class="dev__header-buttons">
+                <div class="dev__header-button">
+                  <i class="fas fa-angle-left"></i>
+                </div>
+                <div class="dev__header-button">
+                  <i class="fas fa-angle-right"></i>
+                </div>
+              </div>
+            </div>
+            <div class="stream__items">
+              <!--! --------------- streamers item 1  ------------------  -->
+              <div class="stream__item">
+                <div class="stream__item-bg">
+                  <img
+                    src="./images/user1.webp"
+                    alt=""
+                    class="stream__item-bg-img"
+                  />
+                </div>
+                <div class="stream__item-numbers"></div>
+
+                <!--! --------------- streamers items discription ------------------  -->
+
+                <div class="stream__item-discriptions">
+                  <div class="stream__item-name">
+                    <span class="stream__item-name-text">ALEX ADAMS</span>
+                  </div>
+                  <div class="stream__item-positions">
+                    <span class="stream__item-positions-text"
+                      >YourPositions:</span
+                    >
+                    <span class="stream__item-positions-num">#10</span>
+                  </div>
+                </div>
+              </div>
+              <!--! --------------- streamers item 2  ------------------  -->
+              <div class="stream__item">
+                <div class="stream__item-bg">
+                  <img
+                    src="./images/user2.png"
+                    alt=""
+                    class="stream__item-bg-img"
+                  />
+                </div>
+                <div class="stream__item-numbers--2"></div>
+
+                <!--! --------------- streamers items discription ------------------  -->
+
+                <div class="stream__item-discriptions">
+                  <div class="stream__item-name">
+                    <span class="stream__item-name-text">JOHN RINSES</span>
+                  </div>
+                  <div class="stream__item-positions">
+                    <span class="stream__item-positions-text"
+                      >YourPositions:</span
+                    >
+                    <span class="stream__item-positions-num">#7</span>
+                  </div>
+                </div>
+              </div>
+              <!--! --------------- streamers item 3  ------------------  -->
+              <div class="stream__item">
+                <div class="stream__item-bg">
+                  <img
+                    src="./images/user3.webp"
+                    alt=""
+                    class="stream__item-bg-img"
+                  />
+                </div>
+                <div class="stream__item-numbers--3"></div>
+
+                <!--! --------------- streamers items discription ------------------  -->
+
+                <div class="stream__item-discriptions">
+                  <div class="stream__item-name">
+                    <span class="stream__item-name-text">SARA JUNIOR</span>
+                  </div>
+                  <div class="stream__item-positions">
+                    <span class="stream__item-positions-text"
+                      >YourPositions:</span
+                    >
+                    <span class="stream__item-positions-num">#8</span>
+                  </div>
+                </div>
+              </div>
+              <!--! --------------- streamers item 4  ------------------  -->
+              <div class="stream__item">
+                <div class="stream__item-bg">
+                  <img
+                    src="./images/user4.webp"
+                    alt=""
+                    class="stream__item-bg-img"
+                  />
+                </div>
+                <div class="stream__item-numbers--4"></div>
+
+                <!--! --------------- streamers items discription ------------------  -->
+
+                <div class="stream__item-discriptions">
+                  <div class="stream__item-name">
+                    <span class="stream__item-name-text">TOMY RASH</span>
+                  </div>
+                  <div class="stream__item-positions">
+                    <span class="stream__item-positions-text"
+                      >YourPositions:</span
+                    >
+                    <span class="stream__item-positions-num">#2</span>
+                  </div>
+                </div>
+              </div>
+              <!--! --------------- streamers item 5  ------------------  -->
+              <div class="stream__item">
+                <div class="stream__item-bg">
+                  <img
+                    src="./images/user5.webp"
+                    alt=""
+                    class="stream__item-bg-img"
+                  />
+                </div>
+                <div class="stream__item-numbers--5"></div>
+
+                <!--! --------------- streamers items discription ------------------  -->
+
+                <div class="stream__item-discriptions">
+                  <div class="stream__item-name">
+                    <span class="stream__item-name-text">XABI ALABA</span>
+                  </div>
+                  <div class="stream__item-positions">
+                    <span class="stream__item-positions-text"
+                      >YourPositions:</span
+                    >
+                    <span class="stream__item-positions-num">#12</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--! ----------------End of streamers ------------------  -->
+
+        <!--! ----------------  TOURNAMENTS ------------------  -->
+        <section class="tournoments">
+          <div class="tournoments__content">
+            <div class="dev__header">
+              <div class="dev__header-title">
+                <span class="text--white"> RECENT </span>
+                <span class="text--pink">TOURNAMENTS</span>
+              </div>
+            </div>
+            <div class="tournoments__main">
+              <!--! ----------------  TOURNAMENTS Left------------------  -->
+
+              <div class="tournoments__main-left">
+                <div class="tournoments__final">
+                  <div class="tournoments__final-content">
+                    <!--! ----------------  TOURNAMENTS Left final battel------------------  -->
+
+                    <div class="tournoments__final-battel">
+                      <!--! ---------------battel header-------------  -->
+                      <div class="tournoments__final-battel-header">
+                        <h2 class="tournoments__final-battel-header-title">
+                          FINAL BATTLE
+                        </h2>
+                        <span class="tournoments__final-battel-header-text"
+                          >THE BEST PLAYER OF THE TOURNAMENTS</span
+                        >
+                      </div>
+                      <!--! ---------------battel main-------------  -->
+
+                      <div class="tournoments__final-battel-main">
+                        <!--! ---------------battel main team 1-------------  -->
+                        <div class="tournoments__final-battel-main-team">
+                          <!--! ---------------battel main flags-------------  -->
+
+                          <div
+                            class="tournoments__final-battel-main-team-flags"
+                          >
+                            <div
+                              class="tournoments__final-battel-main-team-circle2"
+                            >
+                              <img
+                                src="./images/team4.webp"
+                                alt=""
+                                class="tournoments__final-battel-main-team-img"
+                              />
+                            </div>
+                          </div>
+
+                          <!--! ---------------battel main discription-------------  -->
+                          <div
+                            class="tournoments__final-battel-main-team-discription"
+                          >
+                            <h3
+                              class="tournoments__final-battel-main-team-name"
+                            >
+                              DRAGONS
+                            </h3>
+                            <span
+                              class="tournoments__final-battel-main-team-text"
+                              >3teams</span
+                            >
+                          </div>
+                        </div>
+
+                        <!--! ---------------battel main x-------------  -->
+
+                        <div class="tournoments__final-battel-main-x">
+                          <img
+                            src="./images/sward.png"
+                            alt=""
+                            class="tournoments__final-battel-main-x-img"
+                          />
+                        </div>
+                        <!--! ---------------battel main team 2-------------  -->
+
+                        <div class="tournoments__final-battel-main-team">
+                          <!--! ---------------battel main flags-------------  -->
+
+                          <div
+                            class="tournoments__final-battel-main-team-flags--bigger"
+                          >
+                            <div
+                              class="tournoments__final-battel-main-team-circle2--blue"
+                            >
+                              <img
+                                src="./images/team1.webp"
+                                alt=""
+                                class="tournoments__final-battel-main-team-img"
+                              />
+                            </div>
+                          </div>
+
+                          <!--! ---------------battel main discription-------------  -->
+                          <div
+                            class="tournoments__final-battel-main-team-discription"
+                          >
+                            <h3
+                              class="tournoments__final-battel-main-team-name"
+                            >
+                              DRAGONS
+                            </h3>
+                            <span
+                              class="tournoments__final-battel-main-team-text"
+                              >3teams</span
+                            >
+                          </div>
+                        </div>
+
+                        <!--! ---------------battel main x-------------  -->
+
+                        <div class="tournoments__final-battel-main-x">
+                          <img
+                            src="./images/sward.png"
+                            alt=""
+                            class="tournoments__final-battel-main-x-img"
+                          />
+                        </div>
+                        <!--! ---------------battel main team 3-------------  -->
+
+                        <div class="tournoments__final-battel-main-team">
+                          <!--? ---------------battel main flags-------------  -->
+
+                          <div
+                            class="tournoments__final-battel-main-team-flags--yellow"
+                          >
+                            <div
+                              class="tournoments__final-battel-main-team-circle2--yellow"
+                            >
+                              <img
+                                src="./images/team3.webp"
+                                alt=""
+                                class="tournoments__final-battel-main-team-img"
+                              />
+                            </div>
+                          </div>
+
+                          <!--? ---------------battel main discription-------------  -->
+                          <div
+                            class="tournoments__final-battel-main-team-discription"
+                          >
+                            <h3
+                              class="tournoments__final-battel-main-team-name"
+                            >
+                              SNAKES
+                            </h3>
+                            <span
+                              class="tournoments__final-battel-main-team-text"
+                              >4teams</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                      <!--! ---------------battel percented-------------  -->
+
+                      <div class="tournoments__final-battel-percented">
+                        <span class="tournoments__final-battel-percented-num"
+                          >95%</span
+                        >
+                      </div>
+                    </div>
+                    <!--! ----------------  TOURNAMENTS Left final group------------------  -->
+
+                    <div class="tournoments__final-group">
+                      <!--! ----------------  TOURNAMENTS Left final group header------------------  -->
+
+                      <div class="tournoments__final-group-header">
+                        <div class="tournoments__final-group-header-icon">
+                          <i class="fas fa-angle-left"></i>
+                        </div>
+                        <span class="tournoments__final-group-header-text"
+                          >GROUP D</span
+                        >
+                        <div class="tournoments__final-group-header-icon">
+                          <i class="fas fa-angle-right"></i>
+                        </div>
+                      </div>
+                      <!--! ----------------  TOURNAMENTS Left final group main------------------  -->
+
+                      <div class="tournoments__final-group-main">
+                        <!-- ----------------  main left box 1------------------  -->
+
+                        <div class="tournoments__final-group-main-box--active">
+                          <!--? ----------------  main left box------------------  -->
+                          <div class="tournoments__final-group-main-box-left">
+                            <span class="tournoments__final-group-main-num"
+                              >1</span
+                            >
+                            <div class="tournoments__final-group-main-icon">
+                              <img
+                                src="./images/team-icon1.webp"
+                                alt=""
+                                class="tournoments__final-group-main-icon-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-name">
+                              KINGS TEAM</span
+                            >
+                          </div>
+                          <!--? ----------------  main right box------------------  -->
+                          <div class="tournoments__final-group-main-box-right">
+                            <div class="tournoments__final-group-main-coin">
+                              <img
+                                src="./images/coins.png"
+                                alt=""
+                                class="tournoments__final-group-main-coin-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-score"
+                              >182</span
+                            >
+                            <span class="tournoments__final-group-main-rate"
+                              >5.2</span
+                            >
+                          </div>
+                        </div>
+
+                        <!-- ----------------  main left box 2------------------  -->
+
+                        <div class="tournoments__final-group-main-box">
+                          <!--? ----------------  main left box------------------  -->
+                          <div class="tournoments__final-group-main-box-left">
+                            <span class="tournoments__final-group-main-num"
+                              >1</span
+                            >
+                            <div class="tournoments__final-group-main-icon">
+                              <img
+                                src="./images/team-icon1.webp"
+                                alt=""
+                                class="tournoments__final-group-main-icon-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-name">
+                              KINGS TEAM</span
+                            >
+                          </div>
+                          <!--? ----------------  main right box------------------  -->
+                          <div class="tournoments__final-group-main-box-right">
+                            <div class="tournoments__final-group-main-coin">
+                              <img
+                                src="./images/coins.png"
+                                alt=""
+                                class="tournoments__final-group-main-coin-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-score"
+                              >182</span
+                            >
+                            <span class="tournoments__final-group-main-rate"
+                              >5.2</span
+                            >
+                          </div>
+                        </div>
+
+                        <!-- ----------------  main left box 3------------------  -->
+
+                        <div class="tournoments__final-group-main-box">
+                          <!--? ----------------  main left box------------------  -->
+                          <div class="tournoments__final-group-main-box-left">
+                            <span class="tournoments__final-group-main-num"
+                              >1</span
+                            >
+                            <div class="tournoments__final-group-main-icon">
+                              <img
+                                src="./images/team-icon1.webp"
+                                alt=""
+                                class="tournoments__final-group-main-icon-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-name">
+                              KINGS TEAM</span
+                            >
+                          </div>
+                          <!--? ----------------  main right box------------------  -->
+                          <div class="tournoments__final-group-main-box-right">
+                            <div class="tournoments__final-group-main-coin">
+                              <img
+                                src="./images/coins.png"
+                                alt=""
+                                class="tournoments__final-group-main-coin-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-score"
+                              >182</span
+                            >
+                            <span class="tournoments__final-group-main-rate"
+                              >5.2</span
+                            >
+                          </div>
+                        </div>
+
+                        <!-- ----------------  main left box 4------------------  -->
+
+                        <div class="tournoments__final-group-main-box">
+                          <!--? ----------------  main left box------------------  -->
+                          <div class="tournoments__final-group-main-box-left">
+                            <span class="tournoments__final-group-main-num"
+                              >1</span
+                            >
+                            <div class="tournoments__final-group-main-icon">
+                              <img
+                                src="./images/team-icon1.webp"
+                                alt=""
+                                class="tournoments__final-group-main-icon-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-name">
+                              KINGS TEAM</span
+                            >
+                          </div>
+                          <!--? ----------------  main right box------------------  -->
+                          <div class="tournoments__final-group-main-box-right">
+                            <div class="tournoments__final-group-main-coin">
+                              <img
+                                src="./images/coins.png"
+                                alt=""
+                                class="tournoments__final-group-main-coin-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-score"
+                              >182</span
+                            >
+                            <span class="tournoments__final-group-main-rate"
+                              >5.2</span
+                            >
+                          </div>
+                        </div>
+
+                        <!-- ----------------  main left box 5------------------  -->
+
+                        <div class="tournoments__final-group-main-box">
+                          <!--? ----------------  main left box------------------  -->
+                          <div class="tournoments__final-group-main-box-left">
+                            <span class="tournoments__final-group-main-num"
+                              >1</span
+                            >
+                            <div class="tournoments__final-group-main-icon">
+                              <img
+                                src="./images/team-icon1.webp"
+                                alt=""
+                                class="tournoments__final-group-main-icon-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-name">
+                              KINGS TEAM</span
+                            >
+                          </div>
+                          <!--? ----------------  main right box------------------  -->
+                          <div class="tournoments__final-group-main-box-right">
+                            <div class="tournoments__final-group-main-coin">
+                              <img
+                                src="./images/coins.png"
+                                alt=""
+                                class="tournoments__final-group-main-coin-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-score"
+                              >182</span
+                            >
+                            <span class="tournoments__final-group-main-rate"
+                              >5.2</span
+                            >
+                          </div>
+                        </div>
+
+                        <!-- ----------------  main left box 6------------------  -->
+
+                        <div class="tournoments__final-group-main-box">
+                          <!--? ----------------  main left box------------------  -->
+                          <div class="tournoments__final-group-main-box-left">
+                            <span class="tournoments__final-group-main-num"
+                              >1</span
+                            >
+                            <div class="tournoments__final-group-main-icon">
+                              <img
+                                src="./images/team-icon1.webp"
+                                alt=""
+                                class="tournoments__final-group-main-icon-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-name">
+                              KINGS TEAM</span
+                            >
+                          </div>
+                          <!--? ----------------  main right box------------------  -->
+                          <div class="tournoments__final-group-main-box-right">
+                            <div class="tournoments__final-group-main-coin">
+                              <img
+                                src="./images/coins.png"
+                                alt=""
+                                class="tournoments__final-group-main-coin-img"
+                              />
+                            </div>
+                            <span class="tournoments__final-group-main-score"
+                              >182</span
+                            >
+                            <span class="tournoments__final-group-main-rate"
+                              >5.2</span
+                            >
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <!--? ----------------- result 1 -------------- -->
+                <div class="tournoments__result">
+                  <div class="tournoments__result-pentagon purpule--light">
+                    <span class="tournoments__result-pentagon-text">68%</span>
+                  </div>
+                  <div class="tournoments__result-pentagon purpule--dark"></div>
+                  <div class="tournoments__result-bg">
+                    <img
+                      src="./images/callofduty.webp"
+                      alt=""
+                      class="tournoments__result-bg-img"
+                    />
+                  </div>
+                  <div class="tournoments__result-boxtext">
+                    <div class="tournoments__result-text--name">
+                      <span class="tournoments__result-text-title"
+                        >CULL OF DUTY</span
+                      >
+                      <span class="tournoments__result-text-subtitle--min"
+                        >22 people</span
+                      >
+                    </div>
+                    <div class="tournoments__result-text">
+                      <span class="tournoments__result-text-title">TIME</span>
+                      <span class="tournoments__result-text-subtitle"
+                        >22:18:35</span
+                      >
+                    </div>
+                    <div class="tournoments__result-text">
+                      <span class="tournoments__result-text-title">DATE</span>
+                      <span class="tournoments__result-text-subtitle">
+                        2023/10/10
+                      </span>
+                    </div>
+                    <div class="tournoments__result-text">
+                      <span class="tournoments__result-text-title"
+                        >EXPREITON DATE</span
+                      >
+                      <span class="tournoments__result-text-subtitle">
+                        2023/11/11
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <!--? ----------------- result 2 -------------- -->
+
+                <div class="tournoments__result">
+                  <div class="tournoments__result-pentagon blue--light">
+                    <span class="tournoments__result-pentagon-text">92%</span>
+                  </div>
+                  <div class="tournoments__result-pentagon blue--dark"></div>
+                  <div class="tournoments__result-bg">
+                    <img
+                      src="./images/clash.webp"
+                      alt=""
+                      class="tournoments__result-bg-img"
+                    />
+                  </div>
+                  <div class="tournoments__result-boxtext">
+                    <div class="tournoments__result-text--name">
+                      <span class="tournoments__result-text-title"
+                        >clah of clans</span
+                      >
+                      <span class="tournoments__result-text-subtitle--min"
+                        >22 people</span
+                      >
+                    </div>
+                    <div class="tournoments__result-text">
+                      <span class="tournoments__result-text-title">TIME</span>
+                      <span class="tournoments__result-text-subtitle"
+                        >22:18:35</span
+                      >
+                    </div>
+                    <div class="tournoments__result-text">
+                      <span class="tournoments__result-text-title">DATE</span>
+                      <span class="tournoments__result-text-subtitle">
+                        2023/10/10
+                      </span>
+                    </div>
+                    <div class="tournoments__result-text">
+                      <span class="tournoments__result-text-title"
+                        >EXPREITON DATE</span
+                      >
+                      <span class="tournoments__result-text-subtitle">
+                        2023/11/11
+                      </span>
+                    </div>
+                  </div>
+                </div>
+                <div class="tournoments__btn">
+                  <span class="tournoments__btn-text">SHOW MORE</span>
+                </div>
+              </div>
+              <!--! ----------------  TOURNAMENTS right------------------  -->
+
+              <div class="tournoments__main-right">
+                <div class="tournoments__closing">
+                  <div class="tournoments__closing-header">
+                    <h2 class="tournoments__closing-title">
+                      CLOSING TOURNAMENTS
+                    </h2>
+                    <span class="tournoments__closing-text">
+                      PLAY OF BATTLES
+                    </span>
+                  </div>
+                  <div class="tournoments__battels">
+                    <div class="tournoments__battels-teams">
+                      <div class="tournoments__battels-teams-flags">
+                        <div class="tournoments__battels-teams-flags-circle">
+                          <div
+                            class="tournoments__battels-teams-flags-circle-inner"
+                          >
+                            <img
+                              src="./images/team2.webp"
+                              alt=""
+                              class="tournoments__battels-teams-flags-circle-inner-img"
+                            />
+                          </div>
+                        </div>
+                        <span class="tournoments__battels-teams-flags-result"
+                          >0 : 2</span
+                        >
+                        <div class="tournoments__battels-teams-flags-circle">
+                          <div
+                            class="tournoments__battels-teams-flags-circle-inner"
+                          >
+                            <img
+                              src="./images/team6.webp"
+                              alt=""
+                              class="tournoments__battels-teams-flags-circle-inner-img"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="tournoments__battels-teams-text">
+                        <div class="tournoments__battels-teams-text-box">
+                          <h3 class="tournoments__battels-teams-text-name">
+                            SKELETONS
+                          </h3>
+                          <span class="tournoments__battels-teams-text-num"
+                            >2 Numbers</span
+                          >
+                        </div>
+                        <div class="tournoments__battels-teams-text-box">
+                          <h3 class="tournoments__battels-teams-text-name">
+                            WINNERS
+                          </h3>
+                          <span class="tournoments__battels-teams-text-num"
+                            >1 Numbers</span
+                          >
+                        </div>
+                      </div>
+                      <div class="tournoments__battels-teams-percented">
+                        <span class="tournoments__battels-teams-percented-num"
+                          >70%</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tournoments__battels">
+                    <div class="tournoments__battels-teams">
+                      <div class="tournoments__battels-teams-flags">
+                        <div class="tournoments__battels-teams-flags-circle">
+                          <div
+                            class="tournoments__battels-teams-flags-circle-inner"
+                          >
+                            <img
+                              src="./images/team3.webp"
+                              alt=""
+                              class="tournoments__battels-teams-flags-circle-inner-img"
+                            />
+                          </div>
+                        </div>
+                        <span class="tournoments__battels-teams-flags-result"
+                          >2 : 4</span
+                        >
+                        <div class="tournoments__battels-teams-flags-circle">
+                          <div
+                            class="tournoments__battels-teams-flags-circle-inner"
+                          >
+                            <img
+                              src="./images/team4.webp"
+                              alt=""
+                              class="tournoments__battels-teams-flags-circle-inner-img"
+                            />
+                          </div>
+                        </div>
+                      </div>
+                      <div class="tournoments__battels-teams-text">
+                        <div class="tournoments__battels-teams-text-box">
+                          <h3 class="tournoments__battels-teams-text-name">
+                            DRAGONS
+                          </h3>
+                          <span class="tournoments__battels-teams-text-num"
+                            >3 Numbers</span
+                          >
+                        </div>
+                        <div class="tournoments__battels-teams-text-box">
+                          <h3 class="tournoments__battels-teams-text-name">
+                            SNAKES
+                          </h3>
+                          <span class="tournoments__battels-teams-text-num"
+                            >4 Numbers</span
+                          >
+                        </div>
+                      </div>
+                      <div class="tournoments__battels-teams-percented">
+                        <span class="tournoments__battels-teams-percented-num"
+                          >70%</span
+                        >
+                      </div>
+                    </div>
+                  </div>
+                  <div class="tournoments__closing-btn">
+                    <span class="tournoments__closing-btn-text"
+                      >PUT ON THE WINNERS</span
+                    >
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--! ----------------End of  TOURNAMENTS ------------------  -->
+
+        <!--! ---------------- closing ------------------  -->
+        <section class="closing">
+          <div class="closing__content">
+            <!--! ---------------- closing header ------------------  -->
+
+            <div class="dev__header">
+              <div class="dev__header-title">
+                <span class="text--white">POPULAR</span>
+                <span class="text--pink">TOURNAMENTS</span>
+              </div>
+              <div class="dev__header-items">
+                <div class="dev__header-item">
+                  <span class="dev__header-item-text">NEW</span>
+                </div>
+                <div class="dev__header-item active">
+                  <span class="dev__header-item-text">7 DAYS AGO</span>
+                </div>
+                <div class="dev__header-item">
+                  <span class="dev__header-item-text">2 DAYS LATTER</span>
+                </div>
+                <div class="dev__header-item">
+                  <span class="dev__header-item-text">MONTH AGO</span>
+                </div>
+              </div>
+            </div>
+
+            <!--! ---------------- closing main ------------------  -->
+
+            <div class="closing__main">
+              <!--? ---------------- closing main left ------------------  -->
+
+              <div class="closing__main-left">
+                <div class="closing__main-left-bg">
+                  <img
+                    src="./images/tournament1.jpeg"
+                    alt=""
+                    class="closing__main-left-bg-img"
+                  />
+                  <div class="closing__main-left-bg-cover">
+                    <span class="closing__main-left-bg-text"
+                      >Need For Speed</span
+                    >
+                  </div>
+                </div>
+                <div class="closing__main-left-discount">
+                  <div class="closing__main-left-discount-content">
+                    <span class="closing__main-left-discount-text"
+                      >10% Discount</span
+                    >
+                  </div>
+                </div>
+              </div>
+              <!--? ---------------- closing main right ------------------  -->
+
+              <div class="closing__main-right">
+                <div class="closing__main-right-box">
+                  <div class="closing__main-right-content">
+                    <img
+                      src="./images/tournament2.jpg"
+                      alt=""
+                      class="closing__main-right-img"
+                    />
+                    <div class="closing__main-right-discription">
+                      <span class="closing__main-right-text">
+                        STARS WARS LOGO GAME</span
+                      >
+                      <span class="closing__main-right-text">
+                        Your YourPositions: #14
+                      </span>
+                    </div>
+                    <div class="closing__main-right-play">
+                      <i class="fas fa-play closing__main-right-play-icon"></i>
+                    </div>
+                  </div>
+                </div>
+                <div class="closing__main-right-box">
+                  <div class="closing__main-right-content">
+                    <img
+                      src="./images/tournament3.jpeg"
+                      alt=""
+                      class="closing__main-right-img"
+                    />
+                    <div class="closing__main-right-discription">
+                      <span class="closing__main-right-text">
+                        STARS WARS LOGO GAME</span
+                      >
+                      <span class="closing__main-right-text">
+                        Your YourPositions: #14
+                      </span>
+                    </div>
+                    <div class="closing__main-right-play">
+                      <i class="fas fa-play closing__main-right-play-icon"></i>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <!--! ----------------End of  closing ------------------  -->
+      </section>
+
+      <!--! ------------- End of main ---------------- -->
+    </main>
+
+    <footer>
+      <section class="footer">
+        <div class="footer__content">
+          <div class="footer__logo">
+            <div class="footer__logo-bg">
+              <img src="./images/forever.png" alt="" class="footer__logo-img" />
+            </div>
+            <span class="footer__logo-text">PLAY TOO</span>
+          </div>
+          <div class="footer__link">
+            <span class="footer__link-text">content</span>
+            <span class="footer__link-text">faq</span>
+            <span class="footer__link-text">support</span>
+          </div>
+          <div class="footer__social">
+            <div class="footer__social-logo">
+              <i class="footer__social-icon fa-brands fa-youtube"></i>
+            </div>
+            <div class="footer__social-logo">
+              <i class="footer__social-icon fa-brands fa-instagram"></i>
+            </div>
+            <div class="footer__social-logo">
+              <i class="footer__social-icon fa-brands fa-twitter"></i>
+            </div>
+            <div class="footer__social-logo">
+              <i class="footer__social-icon fa-brands fa-telegram"></i>
+            </div>
+            <div class="footer__social-logo">
+              <i class="footer__social-icon fa-brands fa-facebook"></i>
+            </div>
+          </div>
+          <div class="footer__text">
+            <span>playtoo inc 2021 copyright</span>
+          </div>
+        </div>
+      </section>
+    </footer>
+
+    <script src="../node_modules/@fortawesome/fontawesome-free/js/all.min.js"></script>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.5/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-k6d4wzSIapyDyv1kpU366/PK5hCdSbCRGRCMv+eplOQJWyd1fbcAu9OCUj5zNLiq"
+      crossorigin="anonymous"
+    ></script>
+    <script src="./js/sidebar-btn.js"></script>
+  </body>
+</html>

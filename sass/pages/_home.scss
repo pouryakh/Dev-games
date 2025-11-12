@@ -1,0 +1,14 @@
+main {
+  display: flex;
+}
+
+.devgames {
+  width: 83%;
+  @include Responsive(mid) {
+    width: 100%;
+  }
+}
+
+footer {
+  margin-top: 25px;
+}
